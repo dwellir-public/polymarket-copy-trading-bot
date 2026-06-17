@@ -1,1 +1,3 @@
-"py-clob-client-v2" web3 requests
+py-clob-client-v2
+web3
+requests
